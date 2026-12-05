@@ -1,9 +1,0 @@
-﻿__pycache__/
-*.pyc
-browsers/
-dist/
-dist_nuitka/
-*.exe
-*.msi
-*.7z
-*.zip
